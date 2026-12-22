@@ -70,7 +70,7 @@ IT & Systems:
 Productivity & Org:
   - Obsidian (Personal Wiki)
   - Git & GitHub Desktop
-  - International Team Leadership (Scouts)
+  - Teamwork & Intercultural Collaboration (Scouts)
 ```
 
 ---
@@ -89,7 +89,7 @@ Productivity & Org:
 
 *   **Aesthetics:** Cyberpunk, Synthwave, Solarpunk, and Steampunk.
 *   **Tabletop:** Huge fan of board games and card games.
-*   **Scouting:** 15+ years of active leadership in Scouts de Argentina; international delegations in USA (World Scout Jamboree 2019) and Portugal (World Scout Moot 2025).
+*   **Scouting:** 15+ years as an active participant in Scouts de Argentina, attending international gatherings including Chile (2010), Uruguay (2017), USA (World Scout Jamboree 2019), and Portugal (World Scout Moot 2025).
 *   **Animals:** Red pandas, foxes, and black cats! 🐈‍⬛
 
 ---
@@ -160,7 +160,7 @@ IT y Sistemas:
 Productividad y Organización:
   - Obsidian (Wiki Personal)
   - Git & GitHub Desktop
-  - Liderazgo de Equipos Internacionales (Scouts)
+  - Trabajo en Equipo y Colaboración Intercultural (Scouts)
 ```
 
 ---
@@ -179,7 +179,7 @@ Productividad y Organización:
 
 *   **Estéticas:** Cyberpunk, Synthwave, Solarpunk y Steampunk.
 *   **Juegos de Mesa:** Fanático de los juegos de mesa y de cartas.
-*   **Movimiento Scout:** Más de 15 años de liderazgo activo en Scouts de Argentina; delegaciones internacionales en EE.UU. (World Scout Jamboree 2019) y Portugal (World Scout Moot 2025).
+*   **Movimiento Scout:** Más de 15 años participando activamente en Scouts de Argentina, incluyendo encuentros internacionales en Chile (2010), Uruguay (2017), EE.UU. (World Scout Jamboree 2019) y Portugal (World Scout Moot 2025).
 *   **Animales:** Pandas rojos, zorros y gatos negros. 🐈‍⬛
 
 ---
